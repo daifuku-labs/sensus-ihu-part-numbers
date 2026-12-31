@@ -2,7 +2,7 @@
 
 Which version of the IHU (the head unit behind the centre screen) does my car have, and what do its part numbers mean? This is an unofficial, community-made list for Volvo cars with the tall (portrait) Sensus screen: IHU 3.0, 3.1 and 3.2.
 
-**[See the full list: part-numbers.md](part-numbers.md)** (129 entries: hardware, exchange parts, assemblies, software, data and cables)
+**[See the full list: part-numbers.md](part-numbers.md)** (134 entries: hardware, exchange parts, assemblies, software, data and cables)
 
 It holds part numbers only: **no Volvo software, no keys, no VINs, no serial numbers.** Please do not use it as a place to ask for or offer Volvo files.
 
@@ -38,7 +38,7 @@ This table does not apply to cars with Google built in, or to older cars with a 
 
 1. **Units that are known to be IHU 3.1.** HW 31667760 may be one, but this rests on a single V90 built in November 2017, a month that covers both 3.0 and 3.1. Its software points away from 3.0. The unit may also have been replaced.
 2. **What 8F09, 8F0E, 8F06 and 8F0D stand for.** A dealer can print the variant list of a car. The line to look for is **INFOTAINMENT HEAD UNIT, 8Fxx**.
-3. **What the unknown software parts are.**
+3. **What the software parts SWL5, SWK1 and SWK2 are.**
 4. **HW numbers that are missing here**, for example 31667538, 32141086, 32141087, 32343491 or 32343492.
 
 To send a number or a correction, open an issue in this repository. Text is enough: HW number, P number, the three letters on the label (ROW, DAB, VIC, ...), build date, model year and country. **Never post the VIN, the serial number or the QR code, and do not upload a dealer printout: every page carries the VIN.**

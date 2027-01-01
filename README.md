@@ -2,7 +2,7 @@
 
 Which version of the IHU (the head unit behind the centre screen) does my car have, and what do its part numbers mean? This is an unofficial, community-made list for Volvo cars with the tall (portrait) Sensus screen: IHU 3.0, 3.1 and 3.2.
 
-**[See the full list: part-numbers.md](part-numbers.md)** (134 entries: hardware, exchange parts, assemblies, software, data and cables)
+**[See the full list: part-numbers.md](part-numbers.md)** (143 entries: hardware, exchange parts, assemblies, software, data and cables)
 
 It holds part numbers only: **no Volvo software, no keys, no VINs, no serial numbers.** Please do not use it as a place to ask for or offer Volvo files.
 
@@ -24,7 +24,7 @@ This table does not apply to cars with Google built in, or to older cars with a 
 **If the car was built around a change, or the unit may have been replaced,** the build week is not enough:
 
 - Look up the HW number in the [hardware table](part-numbers.md#hardware-hw). It settles the version only if the row does not say "inferred".
-- The processor tells 3.0 from the later units: 3.0 has a Cortex-A9, 3.2 has a Cortex-A15. The 3.1 is thought to be like the 3.2, but nobody has confirmed that yet.
+- The processor tells 3.0 from the later units: 3.0 has a Cortex-A9, 3.1 and 3.2 have a Cortex-A15. For 3.1, this comes from [one car](https://github.com/pengee/sensus-ihu-architecture/issues/4) so far, an XC90 built in February 2018.
 - We do not know a sure test that tells 3.1 from 3.2.
 
 **The software number alone does not settle it.** 32343706, 32343730 and 32343742 were read from 3.2 units, but also from a V90 that is probably a 3.1.

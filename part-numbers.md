@@ -1,6 +1,6 @@
 # Part numbers
 
-Last update: 2026-12-31. 134 entries. To find out which IHU version you have, start with the [README](README.md).
+Last update: 2027-01-01. 143 entries. To find out which IHU version you have, start with the [README](README.md).
 
 **Do not order parts from this list alone.** Check the label on your unit, or ask a dealer.
 
@@ -31,7 +31,7 @@ Last update: 2026-12-31. 134 entries. To find out which IHU version you have, st
 
 The status is about the number itself:
 
-- **Confirmed**: read in Volvo's parts catalogue or an official document, or read by us from a label or a diagnostic readout.
+- **Confirmed**: read in Volvo's parts catalogue or an official document, or read by us from a label, a diagnostic readout or the unit itself.
 - **Reported**: somebody else showed or wrote it in a public place, or it was only seen in a search extract.
 
 Some words mark a guess, whatever the status says:
@@ -175,6 +175,10 @@ What the fields stand for, as far as we know:
 
 **Homebrew shows up here.** It installs in the form of the Gracenote update, so a unit with Homebrew lists 31667039 under SXL3, with other letters after it, in place of the number it had before.
 
+**A unit can hold more than one version.** A 3.2 unit has two sides, A and B. In each of the two Japanese units we read, one side is in use and the other still holds older software: that is the "older side" in the table. "Leftover copy" means an old list of part numbers near the end of the storage. Its numbers belong to neither side.
+
+Some rows also give a date and a version, such as "21w34, version 09.54.02". They are stored next to the part number. We read 21w34 as 2021 week 34. That is a guess, but it roughly fits the dates of the files.
+
 | Software part | Field | What it is | IHU | Seen in | Status | Source |
 |---|---|---|---|---|---|---|
 | 32141790 AB | SWLM | main CPU application | 3.0 | XC90 2015, S90 2017, XC90 2016, XC40 2018 | Reported | OpenIHU Discord; OpenIHU docs |
@@ -190,12 +194,21 @@ What the fields stand for, as far as we know:
 | 31444154 AB | SXL3 | Gracenote data (inferred from the field) | 3.0 | XC90 2015 | Reported | OpenIHU Discord |
 | 31444471 AA | SXLM | map data (inferred from the field) | 3.0 | XC90 2015 | Reported | OpenIHU Discord |
 | 32343706 AA | SWLM | main CPU application | 3.2, and probably 3.1 | XC90 2020, V90 2019, XC60 2019, V60 2021; also the V90 with HW 31667760 | Reported | OpenIHU Discord; Homebrew issue tracker |
-| 32343707 AA | SWLM | main CPU application | 3.2 | V90 2019 and S60 2020, Japan | Confirmed | the unit's own record, two Japanese units |
+| 32343707 AA | SWLM | main CPU application; 21w34, version 09.54.02 | 3.2 | V90 2019 and S60 2020, Japan | Confirmed | the unit's own record and part number files, two Japanese units |
+| 32247705 AA | SWLM | main CPU application; 20w05, version 08.12.05 | 3.2 | S60 2020, Japan (older side) | Confirmed | the unit's part number files, a Japanese unit |
+| 32300302 AA | SWLM | main CPU application; 19w37, version 07.55.03 | 3.2 | S60 2020, Japan (leftover copy) | Confirmed | the unit's part number files, a Japanese unit |
+| 32141228 AC | SWLM | main CPU application; 19w07, version 00.88.08 | 3.2 | V90 2019, Japan (older side) | Confirmed | the unit's part number files, a Japanese unit |
 | 32442622 AA | SWL2 | OS and SH CPU software | 3.2 | XC90 2020, V90 2019, XC60 2019, S60 2021, V60 2021 | Reported | OpenIHU Discord; Homebrew issue tracker |
 | 32343714 AA | SWL2 | OS and SH CPU software | probably 3.1 | the V90 with HW 31667760. One post names it as the XC60 file, but the XC60 2019 that was read has 32442622 | Reported | OpenIHU Discord |
-| 32343715 AB | SWL2 | OS and SH CPU software | 3.2 | V90 2019 and S60 2020, Japan | Confirmed | the unit's own record, two Japanese units |
+| 32343715 AB | SWL2 | OS and SH CPU software; 21w37, version 09.54.03 | 3.2 | V90 2019 and S60 2020, Japan | Confirmed | the unit's own record and part number files, two Japanese units |
+| 32326860 AB | SWL2 | OS and SH CPU software; 20w21, version 08.13.05 | 3.2 | S60 2020, Japan (older side) | Confirmed | the unit's part number files, a Japanese unit |
+| 32300306 AA | SWL2 | OS and SH CPU software; 19w37, version 07.55.03 | 3.2 | S60 2020, Japan (leftover copy) | Confirmed | the unit's part number files, a Japanese unit |
+| 32141232 AC | SWL2 | OS and SH CPU software; 19w07, version 00.88.08 | 3.2 | V90 2019, Japan (older side) | Confirmed | the unit's part number files, a Japanese unit |
 | 31667959 AA | SWBS | boot software | 3.2 | V90 2019 and S60 2020, Japan; XC60 2019; HW 32141084 | Confirmed | the unit's own record, two Japanese units; OpenIHU Discord; aoihu docs |
-| 32343730 AA | SWL3 | software loader and OS drivers | 3.2, and probably 3.1 | V90 2019 and S60 2020, Japan; XC90 2020; V60 2021; also the V90 with HW 31667760 | Confirmed | the unit's own record, two Japanese units; OpenIHU Discord |
+| 32343730 AA | SWL3 | software loader and OS drivers; 21w34, version 09.54.02 | 3.2, and probably 3.1 | V90 2019 and S60 2020, Japan; XC90 2020; V60 2021; also the V90 with HW 31667760 | Confirmed | the unit's own record and part number files, two Japanese units; OpenIHU Discord |
+| 32247710 AA | SWL3 | software loader and OS drivers; 20w05, version 08.12.05 | 3.2 | S60 2020, Japan (older side) | Confirmed | the unit's part number files, a Japanese unit |
+| 32300312 AA | SWL3 | software loader and OS drivers; 19w37, version 07.55.03 | 3.2 | S60 2020, Japan (leftover copy) | Confirmed | the unit's part number files, a Japanese unit |
+| 32141238 AA | SWL3 | software loader and OS drivers; 19w08, version 00.88.09 | 3.2 | V90 2019, Japan (older side) | Confirmed | the unit's part number files, a Japanese unit |
 | 32343742 AA | SWCE | signal database (SignalDB) | 3.2, and probably 3.1 | V90 2019 and S60 2020, Japan; XC90 2020; V60 2021; also the V90 with HW 31667760 | Confirmed | the unit's own record, two Japanese units; OpenIHU Discord; aoihu docs |
 | 31444139 AA | SWK1 | unknown | 3.0 to 3.2 | XC90 2015; V90 2019 and S60 2020, Japan; V60 2021; also the V90 with HW 31667760 | Confirmed | the unit's own record, two Japanese units; OpenIHU Discord |
 | 31444149 AA | SWK2 | unknown | 3.0 to 3.2 | XC90 2015; V90 2019 and S60 2020, Japan; V60 2021; also the V90 with HW 31667760 | Confirmed | the unit's own record, two Japanese units; OpenIHU Discord |
@@ -289,6 +302,7 @@ The USB hub 32375814 (variant KK05) also belongs to that generation.
 - [Volvo's page on MapCare, its map update service (Japan)](https://www.volvocars.com/jp/support/topic/f4376c1ca0102222c0a8015123205c76/), which says that updates continue at least until 2025
 - [Volvo's page on IHU versions by build week](https://www.volvocars.com/uk/support/car/xc90-twin-engine/article/fd8110cde8418d5bc0a8015117d81be7/)
 - NHTSA: [SB-10087103](https://static.nhtsa.gov/odi/tsbs/2016/SB-10087103-5448.pdf), [MC-10169398](https://static.nhtsa.gov/odi/tsbs/2019/MC-10169398-9999.pdf)
+- "The unit's part number files": the files in the `PartNumber` folder of the unit's storage, and an old copy of one, read from two Japanese units. They also seem to hold a serial number, so do not post them.
 - Labels and diagnostic readouts of Japanese units, and the list of its own part numbers that a unit writes into its error records (`IHUInfo.txt`), read from two of them. That file also holds a serial number, so do not post it. Posts in the OpenIHU Discord. Names of owners are left out on purpose.
 
 Volvo and Sensus are trademarks of their owners. This list is not made or approved by Volvo.
